@@ -1,0 +1,5 @@
+{
+  "name": "Symptom Checker: An AI-Powered Disease Diagnosis System",
+  "description": "An AI-powered application that analyzes user-provided symptoms to suggest potential medical conditions, their likelihood, common symptoms, and typical treatments. This tool is for informational purposes only and not a substitute for professional medical advice.",
+  "requestFramePermissions": []
+}
